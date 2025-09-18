@@ -259,3 +259,130 @@ int main() {
     cout << "Pessoa: " << procura(&V[0],matricolabus);
 	return 0;
 }
+//15
+
+/*typedef struct
+{
+	string nome;
+} pessoa;
+
+void Ultimo(pessoa *pessoas2, int j)
+{
+    cout << pessoas2[j-1].nome << endl;
+}
+int main()
+{
+    int i;
+    cin >> i;
+	pessoa pessoas[i];
+	
+	for(int j=0; j < i; j++)
+	{
+        cin>>pessoas[j].nome;
+
+	}
+	Ultimo(&pessoas[0],i);
+
+}*/
+
+//16 
+/*int main()
+{
+    int x,*p;
+    cin >> x;
+    int vet[x];
+    for(int j=0; j < x; j++)
+	{
+        cin>> vet[j];
+
+	}
+    *p = vet[0];
+    *p = *p + 2;
+    cout << *p;
+}*/
+
+//17
+/*typedef struct
+{
+	string nome;
+} pessoa; 
+
+int main()
+{
+    int x;
+    cin >> x;
+    pessoa vet[x],*p;
+    for(int j=0; j < x; j++)
+	{
+        cin>>vet[j].nome;
+
+	}
+    p = vet;
+    p = p + 1;
+    cout << p->nome << endl;
+}*/
+
+//18
+/*void mostrarContador() {
+    static int contador = 0; 
+    contador++;              
+    cout << contador << endl;
+}
+
+int main() {
+    mostrarContador();
+    mostrarContador();
+    mostrarContador();
+    return 0;
+}*/
+//19
+/*int contadorGlobal = 0;
+
+
+extern int contadorGlobal; 
+
+int main() {
+   
+    contadorGlobal++;
+    cout  << contadorGlobal << endl;
+
+    contadorGlobal++;
+    cout  << contadorGlobal << endl;
+
+    contadorGlobal++;
+    cout  << contadorGlobal << endl;
+
+    return 0;
+}*/
+
+//20
+/*typedef struct {
+    string nome;
+    int idade;
+} Pessoa;
+
+void AcharVelho(Pessoa *pessos,string *NomeDoIdoso)
+{
+    int velho = 0;
+    for(int i=0;i<5;i++)
+    {
+        if((pessos[i].idade )> velho)
+        {
+            velho = pessos[i].idade;
+            *NomeDoIdoso = pessos[i].nome;
+        }
+    }
+}
+
+int main()
+{
+    string nomevelho;
+    Pessoa pessoas[5];
+    for(int i=0;i<5;i++)
+    {
+        cin >> pessoas[i].nome;
+        cin >> pessoas[i].idade;
+    }
+    AcharVelho(&pessoas[0],&nomevelho);
+    cout << "o mais velho é " << nomevelho << endl;
+}
